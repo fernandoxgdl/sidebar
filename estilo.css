@@ -1,0 +1,34 @@
+.padre{
+  display:flex;
+  justify-content: flex-end;
+  align-items:center;
+  height: 70vh;
+  border: 1px solid ;
+  margin: 1rem;
+  
+}
+.side-bar{
+  border: 1px solid ;
+  width: 10%;
+  height: 70%;
+  display:flex;
+  flex-direction: column;
+  justify-content: space-around;
+    align-items: center;
+  
+}
+
+.icono{
+  border: 1px solid ;
+  width: 5rem;
+  height: 5rem;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+.material-symbols-outlined{
+    font-size: 3rem;
+     color: #1877f2; 
+}
